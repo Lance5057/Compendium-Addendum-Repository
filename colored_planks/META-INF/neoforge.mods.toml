@@ -1,0 +1,30 @@
+modLoader="javafml" #mandatory
+loaderVersion="47" #mandatory
+license="CC BY-NC-SA 4.0 Deed "
+[[mods]] #mandatory
+modId="addendum_colored_planks" #mandatory
+version="1.0" #mandatory
+displayName="Addendum Colored Planks" #mandatory
+authors="Lance5057, Alan199921, DivineAspect, Skysom, FreneticScribbler, Lanse505, Belathus, RoyalJelly, ParadigmOne, Robynster" #optional
+
+description='''Compendium Addendum: Colored Planks'''
+[[dependencies.addendum_colored_planks]] #optional
+    modId="neoforge" #mandatory
+    type="required" #mandatory
+    versionRange="[21,)" #mandatory
+    ordering="NONE"
+    side="BOTH"
+	
+[[dependencies.addendum_colored_planks]]
+    modId="minecraft"
+    type="required"
+    versionRange="1.21"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.addendum_colored_planks]]
+    modId="compendium"
+    type="required"
+    versionRange="2.2"
+    ordering="AFTER"
+    side="BOTH"
